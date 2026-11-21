@@ -5,7 +5,7 @@ description: "i want to make a dev board"
 created_at: "2026-11-29"
 ---
 
-# November 20: Set up things
+# November 10: Set up things
 
 i am setting up stuff
 i got the board and i was reading the tutorial to figure out what/who/when/where is a capacitor
@@ -13,11 +13,22 @@ i got the board and i was reading the tutorial to figure out what/who/when/where
 
 **Total time spent: 1 hours**
 
-# November 21: USB-C
+# November 11: USB-C
 
 I finally got all the USB-C input thingies connected, including capacitors and the voltage controler and some resistors.
 
 <img width="935" height="723" alt="image" src="https://github.com/user-attachments/assets/06ad4733-969d-4225-97cc-e25276becff6" />
 
 **Total time spent: 2 hours**
+
+# November 21: Finishing Schematic
+
+Crystal oscillator, breaking out I/O headers, and finished the schematic. Assigned footprints. Researched how some stuff worked.
+
+<img width="1311" height="943" alt="Screenshot 2026-11-21 183324" src="https://github.com/user-attachments/assets/d6dd0c2b-f3b1-4455-b966-4d4719b36714" />
+<img width="532" height="439" alt="Screenshot 2026-11-21 170240" src="https://github.com/user-attachments/assets/56bc25b2-6e5d-4236-93fa-9be2986e9fc4" />
+<img width="650" height="376" alt="Screenshot 2026-11-21 170230" src="https://github.com/user-attachments/assets/ca69e981-7b3c-4e22-9bbf-1c904a710dae" />
+
+
+**Total time spent: 3.5 hours**
 
