@@ -32,3 +32,12 @@ Crystal oscillator, breaking out I/O headers, and finished the schematic. Assign
 
 **Total time spent: 3.5 hours**
 
+# November 26: Starting PCB Wiring
+A lot of troubleshooting capacitor placement and updating the footprints for a singular piece...
+
+<img width="232" height="383" alt="Screenshot 2026-11-27 144844" src="https://github.com/user-attachments/assets/cba51882-f041-4d5c-9730-9d0aa41cdfbb" />
+<img width="662" height="328" alt="Screenshot 2026-11-27 145018 2" src="https://github.com/user-attachments/assets/531384bd-faff-4eeb-ac06-fd8ef4ca0395" />
+
+**Total time spent: 2 hours**
+
+
