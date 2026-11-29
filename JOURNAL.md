@@ -40,4 +40,10 @@ A lot of troubleshooting capacitor placement and updating the footprints for a s
 
 **Total time spent: 2 hours**
 
+# November 27
+I got too many errors and warnings I didn't have time to fix because I turn 19 tomorrow! Might continue working on it after I ship. Some wiring issues and whatnot came up, starting saying unrelated objects should be connected, etc. etc. Tried troubleshooting with some gemini and some help from friends but shrug lol
+<img width="1286" height="505" alt="Screenshot 2026-11-28 190405" src="https://github.com/user-attachments/assets/0fa7f358-abb6-4da7-a010-b97401eee290" />
+**Total time spent: 3 hours**
+
+
 
