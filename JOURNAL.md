@@ -1,0 +1,49 @@
+---
+title: "hardware devboard"
+author: "aequi"
+description: "i want to make a dev board"
+created_at: "2026-11-29"
+---
+
+# November 10: Set up things
+
+i am setting up stuff
+i got the board and i was reading the tutorial to figure out what/who/when/where is a capacitor
+<img width="296" height="436" alt="image" src="https://github.com/user-attachments/assets/9a6ba718-cb38-4496-b0eb-6c5e53dc2275" />
+
+**Total time spent: 1 hours**
+
+# November 11: USB-C
+
+I finally got all the USB-C input thingies connected, including capacitors and the voltage controler and some resistors.
+
+<img width="935" height="723" alt="image" src="https://github.com/user-attachments/assets/06ad4733-969d-4225-97cc-e25276becff6" />
+
+**Total time spent: 2 hours**
+
+# November 21: Finishing Schematic
+
+Crystal oscillator, breaking out I/O headers, and finished the schematic. Assigned footprints. Researched how some stuff worked.
+
+<img width="1311" height="943" alt="Screenshot 2026-11-21 183324" src="https://github.com/user-attachments/assets/d6dd0c2b-f3b1-4455-b966-4d4719b36714" />
+<img width="532" height="439" alt="Screenshot 2026-11-21 170240" src="https://github.com/user-attachments/assets/56bc25b2-6e5d-4236-93fa-9be2986e9fc4" />
+<img width="650" height="376" alt="Screenshot 2026-11-21 170230" src="https://github.com/user-attachments/assets/ca69e981-7b3c-4e22-9bbf-1c904a710dae" />
+
+
+**Total time spent: 3.5 hours**
+
+# November 26: Starting PCB Wiring
+A lot of troubleshooting capacitor placement and updating the footprints for a singular piece...
+
+<img width="232" height="383" alt="Screenshot 2026-11-27 144844" src="https://github.com/user-attachments/assets/cba51882-f041-4d5c-9730-9d0aa41cdfbb" />
+<img width="662" height="328" alt="Screenshot 2026-11-27 145018 2" src="https://github.com/user-attachments/assets/531384bd-faff-4eeb-ac06-fd8ef4ca0395" />
+
+**Total time spent: 2 hours**
+
+# November 27
+I got too many errors and warnings I didn't have time to fix because I turn 19 tomorrow! Might continue working on it after I ship. Some wiring issues and whatnot came up, starting saying unrelated objects should be connected, etc. etc. Tried troubleshooting with some gemini and some help from friends but shrug lol
+<img width="1286" height="505" alt="Screenshot 2026-11-28 190405" src="https://github.com/user-attachments/assets/0fa7f358-abb6-4da7-a010-b97401eee290" />
+**Total time spent: 3 hours**
+
+
+
