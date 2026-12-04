@@ -40,10 +40,17 @@ A lot of troubleshooting capacitor placement and updating the footprints for a s
 
 **Total time spent: 2 hours**
 
-# November 27
+# November 27: Mostly finishing wiring and filling
 I got too many errors and warnings I didn't have time to fix because I turn 19 tomorrow! Might continue working on it after I ship. Some wiring issues and whatnot came up, starting saying unrelated objects should be connected, etc. etc. Tried troubleshooting with some gemini and some help from friends but shrug lol
 <img width="1286" height="505" alt="Screenshot 2026-11-28 190405" src="https://github.com/user-attachments/assets/0fa7f358-abb6-4da7-a010-b97401eee290" />
 **Total time spent: 3 hours**
 
+# December 1: Fixing errors and cleanup 
+Went back and fixed all my errors! A lot of what was wrong were some islands on the ground filling and missing connections between elements. I ended up moving some things around. Many errors but I'll have to take a look at that later.
+
+I LOVE VIAS!!!!!!!! PUT VIAS EVERYWHERE !!!!!!!!!!!!!! EVERYONE GET MORE VIA NOW!!!!!!!!!!!
+<img width="786" height="902" alt="image" src="https://github.com/user-attachments/assets/e82e8c36-48b2-4c84-859a-56af0f2e002b" />
+
+**Total time spent: 2 hours**
 
 
