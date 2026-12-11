@@ -1,21 +1,21 @@
 Overview:
-\This is my first PCB project. 
- I made a devboard using KiCad to learn the basics of schematics and wiring and other elements of making PCBs. 
+<br>This is my first PCB project. 
+I made a devboard using KiCad to learn the basics of schematics and wiring and other elements of making PCBs. 
  A devboard is meant to connect various hardware elements back to one central spot which allows you to control and program it.
-\Schematic:
+<br>Schematic:
 <br><img width="619" height="425" alt="image" src="https://github.com/user-attachments/assets/f21611bf-baa5-4769-bf4e-326ac29d8bea" />
-\PCB:
+<br>PCB:
 <br><img width="230" height="440" alt="image" src="https://github.com/user-attachments/assets/0d9a79df-4299-434c-a083-bde771ff3bbb" />
-\3D Model:
+<br>3D Model:
 <br><img width="554" height="450" alt="image" src="https://github.com/user-attachments/assets/a6aae66c-a1b6-420c-970d-865091d9a316" />
 
-Credits: 
+<br>Credits: 
 Hack Club and  @Kai Pereira for the tutorial on how to make a dev board 
 
-Known Issues: 
+<br>Known Issues: 
 No known errors DRC checker, but a few warnings regarding silkscreen clipping and tolerance. 
 
-Bill of Materials:
+<br>Bill of Materials:
 "C1, C11, C12, C17, C2, C3, C4, C5, C6, C7, C8",0402,11,0.1uF,
 "C10, C9",0402,2,1uF,
 "C13, C14",0603,2,10uF,
