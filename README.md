@@ -10,10 +10,10 @@ I made a devboard using KiCad to learn the basics of schematics and wiring and o
 <br><img width="554" height="450" alt="image" src="https://github.com/user-attachments/assets/a6aae66c-a1b6-420c-970d-865091d9a316" />
 
 <br>Credits: 
-Hack Club and  @Kai Pereira for the tutorial on how to make a dev board 
+<br>Hack Club and  @Kai Pereira for the tutorial on how to make a dev board 
 
 <br>Known Issues: 
-No known errors DRC checker, but a few warnings regarding silkscreen clipping and tolerance. 
+<br>No known errors DRC checker, but a few warnings regarding silkscreen clipping and tolerance. 
 
 <br>Bill of Materials:
 <br>"C1, C11, C12, C17, C2, C3, C4, C5, C6, C7, C8",0402,11,0.1uF,
