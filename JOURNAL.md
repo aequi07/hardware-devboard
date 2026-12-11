@@ -54,7 +54,9 @@ Vias are incredibly useful
 **Total time spent: 2 hours**
 
 # December 11: Formatting and Silkscreen editing
-My readme was incredibly scuffed so I went back and improved it. I also learned to export images and added my handle onto the devboard, I might add more later but I have not decided yet. I also deleted many of the R#, C# redundant silkscreen layers.
+My readme was incredibly scuffed so I went back and improved it. I also learned to export images and added my handle onto the devboard. I learned to flip things onto the back silkscreen and added a few doodles.
 <img width="299" height="419" alt="image" src="https://github.com/user-attachments/assets/b1179375-a68b-4368-96c5-661ae07a8612" />
+<img width="341" height="431" alt="image" src="https://github.com/user-attachments/assets/6bbb9919-eb69-4140-893e-b1392ae66356" />
 
-**Total time spent: 1 hours**
+
+**Total time spent: 2 hours**
