@@ -1,4 +1,5 @@
  This is my first PCB project. I made a devboard using Kicad to learn the basics of schematics and wiring and other elements of making PCBs.
-<img width="383" height="729" alt="Screenshot 2026-11-28 194343" src="https://github.com/user-attachments/assets/576bec4d-8269-440e-98af-c92e93a2ccea" />
+<img width="554" height="450" alt="image" src="https://github.com/user-attachments/assets/a6aae66c-a1b6-420c-970d-865091d9a316" />
+
 
 
