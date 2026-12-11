@@ -1,7 +1,7 @@
 ---
 title: "hardware devboard"
 author: "aequi"
-description: "i want to make a dev board"
+description: "dev board project for learning PCB"
 created_at: "2026-11-29"
 ---
 
@@ -48,9 +48,13 @@ I got too many errors and warnings I didn't have time to fix because I turn 19 t
 # December 1: Fixing errors and cleanup 
 Went back and fixed all my errors! A lot of what was wrong were some islands on the ground filling and missing connections between elements. I ended up moving some things around. Many errors but I'll have to take a look at that later.
 
-I LOVE VIAS!!!!!!!! PUT VIAS EVERYWHERE !!!!!!!!!!!!!! EVERYONE GET MORE VIA NOW!!!!!!!!!!!
+Vias are incredibly useful
 <img width="786" height="902" alt="image" src="https://github.com/user-attachments/assets/e82e8c36-48b2-4c84-859a-56af0f2e002b" />
 
 **Total time spent: 2 hours**
 
+# December 11: Formatting and Silkscreen editing
+My readme was incredibly scuffed so I went back and improved it. I also learned to export images and added my handle onto the devboard, I might add more later but I have not decided yet. I also deleted many of the R#, C# redundant silkscreen layers.
+<img width="299" height="419" alt="image" src="https://github.com/user-attachments/assets/b1179375-a68b-4368-96c5-661ae07a8612" />
 
+**Total time spent: 1 hours**
